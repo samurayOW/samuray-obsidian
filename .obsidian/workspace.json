@@ -1,0 +1,306 @@
+{
+  "main": {
+    "id": "4bc450b4b28a13c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "e60be45582c0cf50",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "497093096bbb5a9d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS-certification/Domain-1/1. Define the Benefits of the AWS Cloud.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1. Define the Benefits of the AWS Cloud"
+            }
+          },
+          {
+            "id": "b5300059a6bc39ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS-certification/Domain-1/2. Identify Design Principles of AWS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2. Identify Design Principles of AWS"
+            }
+          },
+          {
+            "id": "b32662851ab5c7f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS-certification/Domain-1/2.1 aws-design-principles-ukr.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2.1 aws-design-principles-ukr"
+            }
+          },
+          {
+            "id": "273ed13bc1f306d2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS-certification/Domain-1/3. Migration to AWS Cloud.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3. Migration to AWS Cloud"
+            }
+          },
+          {
+            "id": "79fd174d470480eb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "AWS-certification/Domain-1/4. Cloud Economics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4. Cloud Economics"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dd0a5ef1fc9c1ef9",
+    "type": "split",
+    "children": [
+      {
+        "id": "b52c071bac1f605e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60f25cce1d9713c7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловий менеджер"
+            }
+          },
+          {
+            "id": "b314c65d8dfb1b1b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Пошук"
+            }
+          },
+          {
+            "id": "dc4a500dd604db68",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "45e31844636b075a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f00f6aa73bbb4f5e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7eafe7ec365860ac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Вітаємо.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Зворотні посилання для Вітаємо"
+            }
+          },
+          {
+            "id": "9ed8c359a1b8a91c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Вітаємо.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Вихідні посилання з Вітаємо"
+            }
+          },
+          {
+            "id": "843080d6a6505070",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Мітки"
+            }
+          },
+          {
+            "id": "b1e127c5c146f9cf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Всі властивості"
+            }
+          },
+          {
+            "id": "0476a7760c10e700",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Вітаємо.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Вміст Вітаємо"
+            }
+          },
+          {
+            "id": "8bfd9a46dbc253a8",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-chat-view",
+              "state": {},
+              "icon": "message-square",
+              "title": "Copilot"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Відкрити провідник файлів": false,
+      "graph:Граф": false,
+      "canvas:Створити нове полотно": false,
+      "daily-notes:Сьогоднішня нотатка": false,
+      "templates:Вставити шаблон": false,
+      "command-palette:Відкрити меню команд": false,
+      "bases:Створити нову базу": false,
+      "copilot:Open Copilot Chat": false
+    }
+  },
+  "active": "79fd174d470480eb",
+  "lastOpenFiles": [
+    "AWS-certification/Domain-1/2. Identify Design Principles of AWS.md",
+    "BE-1344/1344_Classroom_Notes.md",
+    "AWS-certification/Domain-1/1. Define the Benefits of the AWS Cloud.md",
+    "JavaScript/Язык JavaScript/3. Объекты - Основы/3. Объекты - Основы.md",
+    "JavaScript/Язык JavaScript/3. Объекты - Основы/3.1 Объекты.md",
+    "JavaScript/JS_img/Pasted image 20260409233434.png",
+    "JavaScript/JS_img/Pasted image 20251204221717.png",
+    "JavaScript/JS_img/Pasted image 20251105150245.png",
+    "JavaScript/JS_img/Pasted image 20240618195814.png",
+    "JavaScript/JS_img/Pasted image 20240618194835.png",
+    "JavaScript/JS_img/Pasted image 20240618184801.png",
+    "JavaScript/JS_img/Pasted image 20240611185634.png",
+    "JavaScript/JS_img/Pasted image 20240611132225.png",
+    "JavaScript/JS_img/Pasted image 20240609161109.png",
+    "JavaScript/JS_img/Pasted image 20240605182328.png",
+    "JavaScript/JS_img",
+    "JS_img",
+    "AWS-certification/Domain-1/4. Cloud Economics.md",
+    "AWS-certification/Domain-1/3. Migration to AWS Cloud.md",
+    "AWS-certification/Domain-1/2.1 aws-design-principles-ukr.md",
+    "AWS-certification/Domain-1/img",
+    "Samuray Media Hub/Confluence.md",
+    "Вітаємо.md",
+    "Jest/4. 🎭 Jest Mocking. Повний посібник.md",
+    "Samuray Media Hub",
+    "Jest/3. 🧪 Тестування функцій у Jest.md",
+    "Jest/2. 🟢 Jest Basics. Повний конспект.md",
+    "Jest/1. 🧪 Основи тестування ПЗ (для Web Dev).md",
+    "Jest/0. 🔰 Roadmap.md",
+    "Jest",
+    "BE-1344/attachments",
+    "BE-1344/Unit 2 - MOTIVATION.md",
+    "BE-1344/Unit 1.md",
+    "copilot/copilot-conversations/Розбити_файл_на_юніти@20260705_201116.md",
+    "copilot/copilot-conversations/File_Splitting_Request@20260705_201059.md",
+    "copilot/copilot-conversations/даний_файл_має_в_собі_декілька_юнітів_(unit)._мо@20260705_201041.md",
+    "copilot/copilot-conversations",
+    "BE-1344/files/1344_Classroom_Notes.md",
+    "BE-1344/files",
+    "BE-1344/files.zip",
+    "BE-1344",
+    "copilot/copilot-custom-prompts/Clip Web Page.md",
+    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
+    "copilot/copilot-custom-prompts/Rewrite as tweet.md",
+    "copilot/copilot-custom-prompts/Remove URLs.md"
+  ]
+}

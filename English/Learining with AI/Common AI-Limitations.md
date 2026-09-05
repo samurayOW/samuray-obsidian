@@ -1,0 +1,6 @@
+
+| 🤖 AI Limitation                 | 🔍 What it Looks Like                                                                     | 🧰 Strategy to Handle It                            | 📌 Try This Prompt                                                                         |
+| -------------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Hallucination / Derails mid-task | The answer doesn’t relate to your question.<br><br>AI drifts away from the topic or task. | Go back to your original prompt, clarify your task. | _Let’s go back to my original request: I want to…_<br><br>_Let’s stay on task. I want to…_ |
+| Too difficult / too formal       | AI’s answer is above your level or uses unnatural or too formal language.                 | Ask for simpler or more conversational language.    | _Rewrite that in plain English._<br><br>_Rewrite that in conversational simple language._  |
+| Not sure it’s correct            | You suspect the answer might be wrong or misleading.                                      | Cross-check with reliable resources.                |                                                                                            |
