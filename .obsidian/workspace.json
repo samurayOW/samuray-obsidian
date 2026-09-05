@@ -239,7 +239,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 379.171875,
     "collapsed": true
   },
   "left-ribbon": {
@@ -251,10 +251,11 @@
       "templates:Вставити шаблон": false,
       "command-palette:Відкрити меню команд": false,
       "bases:Створити нову базу": false,
-      "copilot:Open Copilot Chat": false
+      "copilot:Open Copilot Chat": false,
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "79fd174d470480eb",
+  "active": "60f25cce1d9713c7",
   "lastOpenFiles": [
     "AWS-certification/Domain-1/2. Identify Design Principles of AWS.md",
     "BE-1344/1344_Classroom_Notes.md",
